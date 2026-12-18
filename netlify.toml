@@ -1,0 +1,6 @@
+# Pandemonument is a plain static site (HTML/CSS/JS, images, MP3s) with no
+# framework or package manager. The repository stores it as zip archives, so
+# the build extracts the final version and publishes its site folder.
+[build]
+  command = "rm -rf dist .site-extract && unzip -q pandemonument_final.zip -d .site-extract && mv '.site-extract/Your Name Final Project/Pandemonument' dist && rm -rf .site-extract"
+  publish = "dist"
